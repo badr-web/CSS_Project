@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio étudiant | Développement web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="home" class="hero">
+    <h1>Mon portfolio étudiant</h1>
+    <p>Apprendre, pratiquer et créer des applications web.</p>
+    <nav class="navbar" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="content">
+    <section class="card" id="about">
+      <h2>About — À propos</h2>
+      <p>Je suis étudiant en développement web et intelligence artificielle. J'apprends à créer des pages accessibles et structurées.</p>
+      <p>Exemple de média intégré : une courte mélodie.</p>
+      <audio controls>
+        <source src="atlasaudio-spa-relaxation-587609.mp3" type="audio/mp3">
+        Votre navigateur ne prend pas en charge l'audio.
+      </audio>
+    </section>
+    <section class="card" id="work">
+      <h2>Work — Mes projets</h2>
+      <article class="project">
+        <h3>Portfolio HTML</h3>
+        <p>Une page avec une navigation, des sections et un formulaire.</p>
+      </article>
+      <article class="project">
+        <h3>Menu de restaurant</h3>
+        <p>Un exercice de structuration d'un menu avec des listes HTML.</p>
+      </article>
+    </section>
+    <section class="card" id="resume">
+      <h2>Resume — Mes compétences</h2>
+      <table border="1">
+        <caption>Compétences en cours d'apprentissage</caption>
+        <thead><tr><th scope="col">Technologie</th><th scope="col">Utilisation</th></tr></thead>
+        <tbody>
+          <tr><td>HTML</td><td>Structure du contenu</td></tr>
+          <tr><td>Git</td><td>Gestion des versions</td></tr>
+          <tr><td>CSS</td><td>Mise en forme à découvrir</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <p><label for="name">Nom :</label><br>
+          <input type="text" id="name" name="name" required></p>
+        <p><label for="email">Adresse e-mail :</label><br>
+          <input type="email" id="email" name="email" required></p>
+        <p><label for="message">Message :</label><br>
+          <textarea id="message" name="message" rows="5" cols="35" required></textarea></p>
+        <button class="submit-button" type="submit">Envoyer</button>
+      </form>
+      <p><small>Formulaire de démonstration : aucun serveur de réception n'est configuré.</small></p>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>Portfolio étudiant — exercice HTML.</p>
+    <a href="#home">Retour en haut</a>
+  </footer>
+</body>
+</html>
